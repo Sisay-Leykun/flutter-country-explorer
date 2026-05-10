@@ -5,8 +5,6 @@
 | **Name** | SISAY LEYKUN |
 | **Student ID** | ATE/0493/15 |
 
-> ⚠️ **Before submitting:** replace the two placeholder values above with your actual name and student ID.
-
 ## 2. Track Chosen
 **Track A — Country Explorer App** using the [RestCountries v3.1 API](https://restcountries.com/v3.1)
 
